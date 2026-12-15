@@ -1,16 +1,9 @@
 ## Hi there
 
-### Short intro:
 
 **AI Enthusiast | Backend Engineer | Turning coffee into code**
 
-Based in Vienna 🇦🇹, building at the intersection of **AI, software engineering, and real-world problem-solving**.
-
-- Exploring LLMs, RAG, and Voice AI  
-- Building with Python, Java, FastAPI, and Docker  
-- Curious about everything that makes machines a little smarter
-
-Tell me no one could solve it, and it's solved ! 
+Backend Engineer based in Vienna, specialising in applied AI, retrieval-augmented generation and voice-based AI systems. Building applications with Python, FastAPI, Java, PostgreSQL, Docker and Azure.
 
 ### Languages & Tools
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
